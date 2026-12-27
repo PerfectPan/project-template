@@ -203,6 +203,17 @@ If `core.hooksPath` is already set to another path, `scripts/install-git-hooks.s
 
 ## Repository Setup
 
+### Start a new project
+
+After creating a repository from this template, complete these steps in the new checkout.
+
+1. Choose your stack and [license](#license). Fill in the [README](README.md) and its translations. Remove unused sections and comments. If you keep only one language, remove the other file, the language switch and its [index entry](docs/README.md#index).
+2. Set the project commands in [AGENTS.md](AGENTS.md) and [Development Setup](#development-setup). Install the [shared checks](#repository-checks) with `gh extension install PerfectPan/gh-repo-checks` and enable the [local hooks](#local-git-hooks).
+3. Replace `.github/workflows/ci.yml.example` with a working `.github/workflows/ci.yml` for your stack. Keep the [Review workflow](.github/workflows/review.yml) enabled. See [CI Execution Policy](#ci-execution-policy).
+4. Choose a [release tool](#release-notes) before the first release.
+
+### Branch protection and labels
+
 Template files do not carry GitHub branch protection settings into every new repository. After creating a GitHub repository from this template, run:
 
 ```bash
