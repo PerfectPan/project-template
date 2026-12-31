@@ -73,7 +73,7 @@ For non-trivial changes:
 
 ## Documentation
 
-- Read [`docs/AGENTS.md`](docs/AGENTS.md) before writing non-code knowledge: adding or changing a file under `docs/`, choosing between a doc and a `Why:` comment, or retiring a Plan.
+- Read [`docs/AGENTS.md`](docs/AGENTS.md) before writing non-code knowledge: editing `README.md`, adding or changing a file under `docs/`, choosing between a doc and a `Why:` comment, or retiring a Plan.
 - Keep `README.md` focused on orientation, quick start, and current user-facing behavior.
 - Use `CONTRIBUTING.md` for contribution workflow.
 - Use `docs/plans/` for active implementation plans while non-trivial work is in flight, and retire completed plans when code lands.
